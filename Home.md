@@ -1,4 +1,5 @@
 This fork is only for personal purpose.
+I'm used it in Unity2022.3.x(LTS)+iOS
 
 # UniversalCodeGenerator with Apple silicon mac
 for latest MacOS(Sequoia)
