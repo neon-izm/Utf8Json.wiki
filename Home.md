@@ -17,6 +17,7 @@ dotnet ./net9.0/Utf8Json.UniversalCodeGenerator.dll -d "../Assets/Scripts/SomeYo
 - Register Resolver
 
 ### Sample 
+Write registration code.
 ```ApplicationInitialize.cs
 using UnityEngine;
 
@@ -34,7 +35,7 @@ public class ApplicationInitialize
     }
 }
 ```
-
+Usage
 ```cs
 var something = JsonSerializer.Deserialize<Something>(json);
 ```
